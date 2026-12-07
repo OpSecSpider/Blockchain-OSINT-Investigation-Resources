@@ -3,7 +3,7 @@
   <p>A curated collection of explorers, analyzers, APIs, regexes and tools for on-chain OSINT investigations.</p>
   <p>
     <img src="https://img.shields.io/badge/chains-12%2B-1f6feb" alt="Chains"/>
-    <img src="https://img.shields.io/badge/updated-November%202026-2ea043" alt="Last update"/>
+    <img src="https://img.shields.io/badge/updated-December%202026-2ea043" alt="Last update"/>
     <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License: MIT"/>
     <img src="https://img.shields.io/badge/PRs-welcome-8250df" alt="PRs welcome"/>
   </p>
@@ -19,13 +19,15 @@
 | Chains | Cross-chain & analytics | Web3 & tooling |
 | --- | --- | --- |
 | [🟠 Bitcoin](#bitcoin---btc) | [🌐 Multichain & AML analytics](#multichain--aml-analytics) | [📜 Smart contracts](#smartcontracts) |
-| [🔷 Ethereum & EVM](#ethereum---eth) | [🌉 Bridges & CCTP](#bridges--cctp) | [🏦 DeFi](#defi) |
+| [🔷 Ethereum & EVM](#ethereum---eth) | [🌉 Bridges & cross-chain swaps](#bridges--cross-chain-swaps) | [🏦 DeFi](#defi) |
 | [🔴 Tron](#tron---trx) | [🚨 Sanctions, hacks & phishing](#sanctions-hacks--phishing) | [🖼️ NFT](#nft) |
 | [⚫ Monero](#monero---xmr) | [🏷️ Name services](#name-services) | [📦 IPFS](#ipfs) |
 | [🔵 Cardano](#cardano---ada) | [🛡️ OPSEC](#crypto-opsec-methodologies-and-info) | [🕶️ Metaverse](#metaverse---web3) |
 | [🟣 Solana](#solana---sol) | [🔎 Dorks](#dork) | [🧰 Tools](#tools) |
 | [💎 TON](#toncoin---ton) | [👤 Accounts to follow](#notable-accounts-to-follow) | [🤝 Contributing](#contributing) |
 | [🪙 Other chains](#other-chains) | [🕵️ Off-chain pivots](#off-chain-pivots) | [📚 Learning](#learning) |
+| | [🌀 Mixers & CoinJoin](#mixers--coinjoin) | [📂 Case studies](#case-studies) |
+| | [💵 Stablecoins & freezes](#stablecoins--freezes) | |
 
 Each chain section has the same structure: **Address Regex → Explorers → Databases and Analyzers → API → Other**.
 
@@ -151,6 +153,9 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Snowtrace](https://snowtrace.io/) | Avalanche C-Chain |
 | [Blockscout](https://eth.blockscout.com/) | Open-source explorer with instances for many other EVM chains and L2s |
 
+> [!NOTE]
+> One Etherscan API V2 key works across many EVM chains, but the free tier does not include all of them: BNB Smart Chain, Base, OP Mainnet and Avalanche need a paid plan. Check the [supported chains list](https://docs.etherscan.io/supported-chains) before planning a trace. Blockscout instances are a free alternative where they exist.
+
 ### ETH Blockchain Databases and Analyzers
 | Link | Description |
 | --- | --- |
@@ -208,6 +213,9 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | `https://api.trongrid.io/v1/accounts/xxx/transactions?limit=200` | TRX transactions of a given address (paginate with `fingerprint`) |
 | `https://api.trongrid.io/v1/accounts/xxx/transactions/trc20?limit=200` | TRC-20 transfers (USDT etc.) of a given address |
 | [TronGrid docs](https://developers.tron.network/reference/get-account-info-by-address) | Full API reference |
+
+> [!TIP]
+> **Following USDT0 from an EVM chain to Tron.** The OFT `send` call on the source chain names the recipient as a `bytes32` and the destination as an endpoint id (`30420` = Tron). Drop the 12 leading zero bytes, prefix the remaining 20 bytes with `41` and Base58Check-encode the result to get the `T…` address.
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -362,16 +370,58 @@ The v1 endpoints of tonapi.io are no longer supported, the examples below use v2
 | [Elliptic](https://www.elliptic.co/) 💰 | Enterprise blockchain analytics and investigations (Elliptic Investigator) |
 | [Chainalysis Reactor](https://reactor.chainalysis.com/) 💰🔑 | Chainalysis investigation software used by law enforcement |
 | [Bubblemaps](https://bubblemaps.io/) | Visualizes token holder clusters, useful to spot insiders and related wallets behind a token |
+| [ChainRecon](https://github.com/OpSecSpider/ChainRecon) | Open-source tracer I maintain (web UI + CLI), runs locally. Covers EVM chains, BTC, LTC, DOGE, BCH, Tron, Solana, TON and XRP, follows THORChain / MAYAChain / Chainflip / Axelar swaps from the protocols' own records, and checks labels, sanctions and stablecoin freezes |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
-## BRIDGES & CCTP
+## BRIDGES & CROSS-CHAIN SWAPS
+Stolen funds usually leave the chain through a bridge or a cross-chain swap. Most of these protocols publish their own record of each transfer, so the next hop can be read from the source instead of guessed from amounts and timing.
+
 | Link | Description |
 | --- | --- |
 | [Range](https://explorer.range.org/) | CCTP (Circle USDC) transactions explorer |
 | [Wormholescan](https://wormholescan.io/) | Wormhole bridge transfers and messages explorer |
-| [LayerZero Scan](https://layerzeroscan.com/) | LayerZero cross-chain messages explorer (Stargate and other OFT bridges) |
+| [LayerZero Scan](https://layerzeroscan.com/) | LayerZero cross-chain messages explorer (Stargate, USDT0 and other OFT bridges) |
 | [Socketscan](https://www.socketscan.io/) | Explorer for bridges aggregated by Socket / Bungee |
+| [Runescan](https://runescan.io/) | THORChain explorer: swaps, inbound and outbound legs, affiliate fees |
+| [THORChain.net](https://thorchain.net/) | THORChain explorer and network dashboard |
+| [MAYAChain Explorer](https://www.explorer.mayachain.info/) | Explorer for MAYAChain, the THORChain fork with Dash, Kujira, Arbitrum and Zcash pools |
+| [Chainflip Scan](https://scan.chainflip.io/) | Chainflip swaps, deposit channels and broker addresses |
+| [Axelarscan](https://axelarscan.io/) | Axelar GMP calls and token transfers between EVM chains and Cosmos |
+| [Across](https://app.across.to/transactions) | Across bridge deposits and relayer fills |
+| [Mayan Explorer](https://explorer.mayan.finance/) | Mayan swaps between Solana, EVM chains and others (Swift, MCTP, Wormhole routes) |
+
+### Bridge and swap APIs
+| Req | Description |
+| --- | --- |
+| `https://gateway.liquify.com/chain/thorchain_midgard/v2/actions?txid=xxx` | THORChain Midgard: the swap behind an inbound tx hash, with the outbound chain, address and txid |
+| `https://gateway.liquify.com/chain/thorchain_midgard/v2/actions?address=xxx` | THORChain Midgard: all swaps involving an address on any connected chain |
+| `https://midgard.mayachain.info/v2/actions?txid=xxx` | The same Midgard API for MAYAChain |
+| `https://app.across.to/api/deposit/status?originChainId=xxx&depositId=xxx` | Across: status, fill tx and recipient of a deposit |
+| `https://explorer-api.mayan.finance/v3/swap/trx/xxx` | Mayan: source and destination of a swap from a tx hash |
+| `https://api.axelarscan.io/gmp/searchGMP` | Axelarscan: search GMP calls by tx hash or address (POST, JSON body) |
+
+<sub>[⬆ back to top](#table-of-contents)</sub>
+
+## MIXERS & COINJOIN
+| Info / Tool | Description |
+| --- | --- |
+| Tornado Cash denomination matching | Pools take fixed amounts (0.1 / 1 / 10 / 100 ETH). Compare the set of notes deposited by a suspect with the set withdrawn to fresh addresses in the same time window. A matching note set is strong circumstantial evidence, never proof |
+| [Demixing Tornado cash bot](https://flipsidecrypto.xyz/AMLBot/demixin-eth-for-tornadocash-JCcIiS) | Tool for demixing transactions made using Tornado Cash (updated weekly) |
+| CoinJoin (Wasabi, Whirlpool, JoinMarket) | Recognisable by many equal-value outputs in one transaction. Treat the trail as obscured past it and look for post-mix spends that recombine the outputs |
+| CashFusion (Bitcoin Cash) | The BCH equivalent of CoinJoin: many inputs and outputs from different owners in one transaction |
+
+<sub>[⬆ back to top](#table-of-contents)</sub>
+
+## STABLECOINS & FREEZES
+Tether and Circle can freeze tokens at an address. Before reporting, check whether the stolen stablecoins are still there and whether the address is already blacklisted.
+
+| Link | Description |
+| --- | --- |
+| [USDT on Ethereum: `isBlackListed`](https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7#readContract) | Read the Tether contract to see whether an address is frozen |
+| [USDC on Ethereum: `isBlacklisted`](https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48#readProxyContract) | Read the Circle contract to see whether an address is frozen |
+| [USDT on Tron](https://tronscan.org/#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t) | The TRC-20 USDT contract: holders, transfers and the `isBlackListed` call under Contract |
+| [USDT0](https://usdt0.to/) | Omnichain USDT built on LayerZero OFT. Transfers between chains show up on [LayerZero Scan](https://layerzeroscan.com/) |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -388,6 +438,8 @@ The v1 endpoints of tonapi.io are no longer supported, the examples below use v2
 | [BlockThreat](https://blockthreat.com/) | Weekly newsletter on hacks, scams and threat intel in crypto |
 | [eth-phishing-detect](https://github.com/MetaMask/eth-phishing-detect) | MetaMask's list of known phishing domains |
 | [Chainabuse](https://www.chainabuse.com/) | Community scam and hack reports for addresses and domains |
+| [FBI IC3 Public Service Announcements](https://www.ic3.gov/PSA) | FBI notices; some attribute hacks and list the attackers' addresses, e.g. [Bybit / TraderTraitor](https://www.ic3.gov/PSA/2025/PSA250226) |
+| [ScamSniffer scam-database](https://github.com/scamsniffer/scam-database) | Open list of phishing and drainer domains |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -526,6 +578,7 @@ Once an address is linked to a name or a company, these sources help to continue
 | [Impersonator](https://chromewebstore.google.com/detail/impersonator/hgihfkmoibhccfdohjdbklmmcknjjmgl) | Spoof an ETH address for authenticating in dApps |
 | [INTERPOL Hardware Wallets List](https://github.com/INTERPOL-Innovation-Centre/HardwareWallets_DF_List) | Hardware wallets catalogue with photos, to recognize devices during searches and seizures |
 | [Chainlist](https://chainlist.org/) | Chain IDs and RPC endpoints for every EVM network |
+| [ChainRecon](https://github.com/OpSecSpider/ChainRecon) | Open-source on-chain tracer I maintain: fund-flow graph, cross-chain swap lookups, Tornado Cash linking, freeze checks and case-file export. Runs locally, nothing is uploaded |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -534,6 +587,16 @@ Once an address is linked to a name or a company, these sources help to continue
 | --- | --- |
 | [Basel Institute eLearning](https://learn.baselgovernance.org/) | Free courses on crypto investigations, asset recovery and AML for law enforcement and compliance |
 | [On-Chain Investigations Tools List](https://github.com/OffcierCia/On-Chain-Investigations-Tools-List) | Huge link collection by officercia, several entries above come from it |
+
+<sub>[⬆ back to top](#table-of-contents)</sub>
+
+## CASE STUDIES
+Worked investigations that use the resources above, each with a full report, screenshots and every transaction hash.
+
+| Case | Chains | What it shows |
+| --- | --- | --- |
+| [$2.84M BSC theft → Tornado Cash → USDT0 → Tron OTC](https://github.com/OpSecSpider/Case-BSC-Theft-Tornado-USDT0-Tron) | BSC · Ethereum · Tron | Bridge links proven from Across / Mayan records and OFT calldata, Tornado Cash note-set match, freeze check |
+| [Bybit $1.46B hack: 13,059 ETH → 351.83 BTC via THORChain](https://github.com/OpSecSpider/Case-Bybit-Hack-THORChain-ETH-BTC) | Ethereum · THORChain · Bitcoin | 212 laundering wallets clustered by a shared dust address, every swap proven from Midgard, link back to FBI-listed addresses |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
