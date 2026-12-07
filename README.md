@@ -67,7 +67,7 @@ Each chain section has the same structure: **Address Regex → Explorers → Dat
 | [Whalealert](https://whale-alert.io/) | An alerting system, helpful to get alerts when wallets with a big amount of funds make transactions |
 | [BTCparser](https://btcparser.com/) | A project to get information about different kinds of wallets, it monitors old wallets or wallets related to the Satoshi era |
 | [Bitref](https://bitref.com) | A simple address explorer. It displays the amount of Bitcoin held on given addresses |
-| [Arkham Intelligence](https://platform.arkhamintelligence.com) 🔑 | Entity labelling and network mapping across different chains (BTC, ETH, TRON, SOL and more) |
+| [Arkham Intelligence](https://arkm.com/) 🔑 | Entity labelling and network mapping across different chains (BTC, ETH, TRON, SOL and more) |
 | [Metasleuth](https://metasleuth.io/) | BTC address explorer and wallet monitor |
 | [Blockstream.info](https://blockstream.info/) | Lightweight, no-JS-friendly Bitcoin and Liquid explorer by Blockstream |
 | [Mempool Space](https://mempool.space/) | A graphical dashboard to analyze the history of block congestion, fees, Lightning Network and mining activities |
@@ -82,7 +82,7 @@ Each chain section has the same structure: **Address Regex → Explorers → Dat
 | [Scamalert](https://scam-alert.io/) | A search engine for scams and fraud-related crypto addresses |
 | [Cryptoscamdb](https://cryptoscamdb.org/scams) | A scam database which contains information about scam sites and related addresses |
 | [Ransomwhere](https://ransomwhe.re/) | Bitcoin addresses used in ransomware activities, the database is in raw format and it's integrated into the Chainabuse service |
-| [SPLcenter Addresslist](https://www.splcenter.org/cryptocurrency-report) | A spreadsheet containing information about addresses used by extremists and far-right communities |
+| [SPLcenter Addresslist](https://www.splcenter.org/resources/reports/cryptocurrency-report/) | A spreadsheet containing information about addresses used by extremists and far-right communities |
 
 ### BTC API
 | Req | Description |  
@@ -105,7 +105,6 @@ Each chain section has the same structure: **Address Regex → Explorers → Dat
 | [Cryptocurrencyalerting](https://cryptocurrencyalerting.com/wallet-watch.html) | Get alerts about transactions related to a given address |
 | [Aware Online](https://www.aware-online.com/en/osint-tools/cryptocurrency-search-tool/) | Different tools to conduct OSINT investigations on given BTC addresses |
 | [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform) | A Maltego transform which leverages GraphSense for crypto investigations |
-| [Paxful](https://paxful.com/user/XXX) | A P2P exchange that, starting from a given nickname, lets you explore users and info related to them |
 | [Bitcoin prefixes address list](https://github.com/citizen010/bitcoin-prefixes-address-list) | Lists of Bitcoin addresses grouped by prefix, handy to validate or recognize address formats |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
@@ -132,8 +131,7 @@ Each chain section has the same structure: **Address Regex → Explorers → Dat
 | [Ethplorer](https://ethplorer.io/) | Track portfolios of any Ethereum address with comprehensive balance charts and transactions |
 | [ENS Domains](https://app.ens.domains/) | An ENS domain explorer, mainly used to purchase this kind of asset, it also helps to find ENS domains and related information |
 | [Breadcrumbs.app](https://www.breadcrumbs.app/) 🔑 | An investigation tool that helps to visualize address relations, it also contains information about sanctioned addresses and assets. It supports BTC, ETH and any ERC-20 token |
-| [Arkham Intelligence](https://platform.arkhamintelligence.com) 🔑 | Entity labelling and network mapping across different chains (BTC, ETH, TRON, SOL and more) |
-| [Watchers.pro](https://watchers.pro) 🔑⚠️ | Needs a MetaMask login: create a sock wallet first. A tool that provides a dashboard for clustering and inspecting DeFi and altcoin related entities |
+| [Arkham Intelligence](https://arkm.com/) 🔑 | Entity labelling and network mapping across different chains (BTC, ETH, TRON, SOL and more) |
 | [Metasleuth](https://metasleuth.io/) | ETH address explorer and wallet monitor |
 | [TrackEnn](https://github.com/kennbroorg/trackenn) | Traceability project in blockchain. Ethereum for now. Transactions, internals, ERC-20 transfers, contracts, internal tagging, labeling, etc. |
 | [Ward Graph](https://github.com/WardAnalytics/WardGraph) | Open-source graph explorer for the ETH blockchain (the hosted wardgraph.com instance is offline) |
@@ -161,12 +159,12 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Chainabuse](https://www.chainabuse.com/) | Report a cryptocurrency hack or scam across multiple blockchains and search addresses and domains to see if they are connected to any fraudulent activity. It supports BTC, ETH, TRON, SOL, ADA and more |
 | [Scamsearch](https://www.scamsearch.io/) | A global scam database. Search by profile picture, email, username, pseudonym, phone number, crypto address or website |
 | [Cryptoscamdb](https://cryptoscamdb.org/scams) | A scam database which contains information about scam sites and related addresses |
-| [SPLcenter Addresslist](https://www.splcenter.org/cryptocurrency-report) | A spreadsheet containing information about addresses used by extremists and far-right communities |
+| [SPLcenter Addresslist](https://www.splcenter.org/resources/reports/cryptocurrency-report/) | A spreadsheet containing information about addresses used by extremists and far-right communities |
 | [Walletlabels](https://www.walletlabels.xyz/) | Search engine based on a collection of more than 7.5M labeled ETH addresses | 
 | [RektRadar](https://rektradar.io/) | Ethereum scam detector: mempool monitoring, deployer-graph clustering, 80+ on-chain flags per contract, groups scams by common funder |
 | [etherscan-labels](https://github.com/brianleect/etherscan-labels) | Full dump of Etherscan labels in JSON / CSV (includes the phish-hack list) |
 | [RolodETH](https://github.com/verynifty/RolodETH) | Open-source Ethereum address tag database |
-| [Dune](https://dune.com/browse/dashboards) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
+| [Dune](https://dune.com/discover/content/trending) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
 
 ### ETH Other
 | Link | Description |
@@ -178,7 +176,6 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Aware Online](https://www.aware-online.com/en/osint-tools/cryptocurrency-search-tool/) | Different tools to conduct OSINT investigations on given ETH addresses |
 | [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform) | A Maltego transform which leverages GraphSense for crypto investigations |
 | [Etherscan Transforms for Maltego](https://www.maltego.com/transform-hub/etherscan/) | The official Etherscan transform for Maltego |
-| [Paxful](https://paxful.com/user/XXX) | A P2P exchange that, starting from a given nickname, lets you explore users and info related to them |
 | [Cielo](https://app.cielo.finance/) | A tool for tracking and monitoring EVM wallets |
 | [Swiss-Knife (eth.sh)](https://eth.sh/) | Formerly swiss-knife.xyz. Decodes EVM transactions and calldata in a readable way |
 | [rolod0x](https://rolod0x.io/) | Private open-source address book extension: shows your own labels for addresses on any site and chain |
@@ -201,7 +198,7 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [MistTrack](https://misttrack.io/) 🔑 | SlowMist AML platform: address risk score, labels and fund-flow graphs, very strong on TRON / USDT |
 | [OKLink](https://www.oklink.com/tron) | Multichain explorer with address labels and TRC-20 token transfers |
 | [3xpl.com](https://3xpl.com/tron) | Fastest ad-free universal block explorer |
-| [Arkham Intelligence](https://platform.arkhamintelligence.com) 🔑 | Entity labelling and network mapping, supports TRON |
+| [Arkham Intelligence](https://arkm.com/) 🔑 | Entity labelling and network mapping, supports TRON |
 | [Chainabuse](https://www.chainabuse.com/) | Scam and hack reports, supports TRON addresses |
 
 ### TRX API
@@ -235,7 +232,7 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 ### XMR Blockchain Databases and Analyzers
 | Link | Description |
 | --- | --- |
-| ~~[Antinalysis](https://antinalysis.org/example)~~ | ~~Service maintained and hosted by activists, it uses machine learning to analyze information about an address and its related transactions~~ Offline. [#BeCarefulWhatYouOSINTWith](https://www.justice.gov/opa/pr/incognito-market-owner-arrested-operating-one-largest-illegal-narcotics-marketplaces) |
+| ~~[Antinalysis](https://antinalysis.org/example)~~ | ~~Service maintained and hosted by activists, it uses machine learning to analyze information about an address and its related transactions~~ Offline. [#BeCarefulWhatYouOSINTWith](https://www.justice.gov/archives/opa/pr/incognito-market-owner-arrested-operating-one-largest-illegal-narcotics-marketplaces) |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -294,7 +291,7 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | Address regex | Description |
 | --- | --- |
 | `-?[0-9]:[a-fA-F0-9]{64}` | The raw address: workchain id and a 64-character hex account id |
-| `[EUkf0]Q[A-Za-z0-9_-]{46}` | User-friendly address (base64url with crc16 checksum): `EQ` bounceable, `UQ` non-bounceable, `kQ`/`0Q` testnet. Some insight on different kinds of [wallets](https://docs.ton.org/participate/wallets/contracts) |
+| `[EUkf0]Q[A-Za-z0-9_-]{46}` | User-friendly address (base64url with crc16 checksum): `EQ` bounceable, `UQ` non-bounceable, `kQ`/`0Q` testnet. Some insight on different kinds of [wallets](https://docs.ton.org/contracts/standard/wallets/comparison) |
 | `\w+ \w+ \w+` | Some explorers also show generated nicknames like `Graceful Tan Takin` |
 
 ### TON Blockchain explorers
@@ -319,7 +316,6 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Ton place](https://ton.place/) | A platform to monetize content and fanbase, dork `site:ton.place [content]` |
 | [Tonex](https://tonex.app/) | A social network directly integrated with the TON network |
 | [ATOP](https://github.com/aaarghhh/a_TON_of_privacy) | A tool for investigations on TON NFTs like Telegram anonymous numbers, Telegram usernames, and TON domains |
-| [TON Forbes](https://tonforbes.com) | TON Forbes is an intelligent social rating of The Open Network blockchain wallets |
 
 ### TON APIs
 The v1 endpoints of tonapi.io are no longer supported, the examples below use v2.
@@ -329,7 +325,7 @@ The v1 endpoints of tonapi.io are no longer supported, the examples below use v2
 | Get bulk info about some addresses | ```curl -X POST 'https://tonapi.io/v2/accounts/_bulk' -H 'Content-Type: application/json' -d '{"account_ids":["0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf"]}'``` |
 | Search for a TON domain | ```curl 'https://tonapi.io/v2/accounts/search?name=wallet.ton'``` |
 | Get domain info (owner NFT, expiration) | ```curl 'https://tonapi.io/v2/dns/wallet.ton'``` |
-| List Telegram anonymous numbers (collection items) | ```curl 'https://tonapi.io/v2/nfts/collections/0:0e41dc1dc3c9067ed24248580e12b3359818d83dee0304fabcf80845eafafdb2/items?limit=1000&offset=0'``` |
+| List Telegram anonymous numbers (collection items) | ```curl 'https://tonapi.io/v2/nfts/collections/0:0e41dc1dc3c9067ed24248580e12b3359818d83dee0304fabcf80845eafafdb2/items?limit=100&offset=0'``` |
 | Get a backresolve of a domain | ```curl 'https://tonapi.io/v2/accounts/0:ba60bfbd527c0cd2d70c6396630c50a498af015b987adaad1d4a9e287f604536/dns/backresolve'``` |
 | Get current bids for a domain | ```curl 'https://tonapi.io/v2/dns/wallet.ton/bids'``` |
 
@@ -350,7 +346,7 @@ The v1 endpoints of tonapi.io are no longer supported, the examples below use v2
 ## MULTICHAIN & AML ANALYTICS
 | Link | Description |
 | --- | --- |
-| [Arkham Intelligence](https://platform.arkhamintelligence.com) 🔑 | Entity labelling, fund-flow visualizer and alerts across BTC, EVM chains, TRON, SOL and more |
+| [Arkham Intelligence](https://arkm.com/) 🔑 | Entity labelling, fund-flow visualizer and alerts across BTC, EVM chains, TRON, SOL and more |
 | [MistTrack](https://misttrack.io/) 🔑 | SlowMist AML platform: risk scoring, labels (exchanges, mixers, hackers) and fund-flow graphs |
 | [Nansen](https://www.nansen.ai/) 💰🔑 | Large wallet label database ("Smart Money", funds, exchanges) for EVM chains and Solana |
 | [Metasleuth](https://metasleuth.io/) | BlockSec fund-flow tracing across BTC, EVM chains and TRON |
@@ -470,11 +466,11 @@ Once an address is linked to a name or a company, these sources help to continue
 | [EIS3](https://github.com/salaheldinaz/EIS3) | An ENS domain (.eth domain) analyzer |
 | [heimdall-rs](https://github.com/Jon-Becker/heimdall-rs) | EVM bytecode decompiler and toolkit, works on unverified contracts |
 | [whatsABI](https://github.com/shazow/whatsabi) | Recovers function selectors and ABI from unverified contract bytecode |
-| [Dedaub Library](https://library.dedaub.com/) | Decompiled and verified contracts search across EVM chains |
+| [Dedaub](https://app.dedaub.com/) | Decompiler and contract explorer across EVM chains, reads contracts with no published source |
 | [Otterscan](https://github.com/otterscan/otterscan) | Fast local block explorer on top of your own Erigon / Reth node, no third party sees your queries |
 | [De.Fi Scanner](https://de.fi/scanner) | Smart contract risk scanner (honeypots, owner privileges, proxy) |
 | [revoke.cash](https://revoke.cash/) | Shows token approvals of an address, useful to understand drainer victims |
-| [Dune](https://dune.com/browse/dashboards) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
+| [Dune](https://dune.com/discover/content/trending) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -491,18 +487,16 @@ Once an address is linked to a name or a company, these sources help to continue
 | Tool | Description |
 | --- | --- |
 | [Opensea](https://opensea.io/) | The first and most relevant NFT marketplace, it also supports ENS names, accounts can be explored using this pattern: https://opensea.io/[nickname] |
-| [Binance NFT](https://www.binance.com/en/nft/) | NFT marketplace directly managed by Binance |
 | [Rarible](https://rarible.com/) | Another NFT marketplace, it supports ETH, SOL, Tezos and Polygon |
 | [Crypto.com](https://crypto.com/nft) | NFT marketplace directly managed by Crypto.com |
 | [NFT Calendar](https://nftcalendar.io/) | A calendar for NFT projects, it doesn't require any author validation |
 | [NFTfinder](https://www.nyckel.com/nft-finder/) | A reverse search for finding NFTs, it supports images, addresses and so on | 
-| [Compass](https://compass.art/pulse) | An explorer which helps to understand statistics about NFTs |
 | [NFT Analyst Starter Pack](https://github.com/a16z/nft-analyst-starter-pack) | Using an Alchemy API key, it can generate CSV extracts for all token transfers, historical sales, and each underlying item's metadata |
 | [GetGems](https://getgems.io/top-collections/) | Another NFT marketplace for TON network assets |
 | [NFTGO.io](https://nftgo.io/) | Discover, analyze, and trade NFTs, aided by in-depth analytics and toolkits |
 | [NFT scan](https://www.nftscan.com/) | An NFT explorer which supports different blockchains like Ethereum, BNB Chain, Polygon, Solana and others |
-| [Dune](https://dune.com/browse/dashboards) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
-| [ZORA](https://zora.co/collect/eth:0x054460490780a6eb15625d703db1754e0b78d846) | A platform for minting NFTs, it lets you explore useful mint statistics |
+| [Dune](https://dune.com/discover/content/trending) 🔑 | A community-driven dashboards collection, useful for exploring ETH, tokens and NFTs | 
+| [Zora](https://zora.co/) | Onchain posting and minting platform on Base and Zora Network; profiles show what an address created and collected |
 
 ### NFT Databases and Analyzers
 | Link | Description |
@@ -548,7 +542,7 @@ Once an address is linked to a name or a company, these sources help to continue
 | --- | --- |
 | [Rugpullfinder (Inactive)](https://x.com/rugpullfinder) | The NFT community's premier source of information |
 | [ZachXBT](https://x.com/zachxbt) | On-chain sleuth. Rug pull survivor turned 2D detective |
-| [ZachXBT investigations](https://zachxbt.mirror.xyz/) | Long-form investigations by ZachXBT on Mirror |
+| [ZachXBT investigations](https://paragraph.com/@investigations) | Long-form investigations by ZachXBT on Paragraph (formerly Mirror) |
 | [PeckShieldAlert](https://x.com/PeckShieldAlert) | Real-time alerts on hacks, exploits and stolen funds movements |
 | [BlockSecTeam](https://x.com/BlockSecTeam) | Exploit analyses and attack alerts from BlockSec (Phalcon, MetaSleuth) |
 | [CertiKAlert](https://x.com/CertiKAlert) | Alerts on exploits, rug pulls and phishing |
