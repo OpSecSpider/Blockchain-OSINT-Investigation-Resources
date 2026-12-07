@@ -69,7 +69,6 @@ Each chain section has the same structure: **Address Regex → Explorers → Dat
 | [Bitref](https://bitref.com) | A simple address explorer. It displays the amount of Bitcoin held on given addresses |
 | [Arkham Intelligence](https://platform.arkhamintelligence.com) 🔑 | Entity labelling and network mapping across different chains (BTC, ETH, TRON, SOL and more) |
 | [Metasleuth](https://metasleuth.io/) | BTC address explorer and wallet monitor |
-| [SpyderLab](https://www.spyderlab.org/) | Spyderlab.org offers blockchain forensics, crypto AML solutions, and OSINT tools for comprehensive investigative analysis |
 | [Blockstream.info](https://blockstream.info/) | Lightweight, no-JS-friendly Bitcoin and Liquid explorer by Blockstream |
 | [Mempool Space](https://mempool.space/) | A graphical dashboard to analyze the history of block congestion, fees, Lightning Network and mining activities |
 
@@ -179,10 +178,9 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Aware Online](https://www.aware-online.com/en/osint-tools/cryptocurrency-search-tool/) | Different tools to conduct OSINT investigations on given ETH addresses |
 | [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform) | A Maltego transform which leverages GraphSense for crypto investigations |
 | [Etherscan Transforms for Maltego](https://www.maltego.com/transform-hub/etherscan/) | The official Etherscan transform for Maltego |
-| [Demixing Tornado cash bot](https://flipsidecrypto.xyz/AMLBot/demixin-eth-for-tornadocash-JCcIiS) | Tool for demixing transactions made using Tornado Cash (updated weekly) |
 | [Paxful](https://paxful.com/user/XXX) | A P2P exchange that, starting from a given nickname, lets you explore users and info related to them |
 | [Cielo](https://app.cielo.finance/) | A tool for tracking and monitoring EVM wallets |
-| [Swiss-Knife Explorer](https://explorer.swiss-knife.xyz/) | Decodes EVM transactions and calldata in a readable way |
+| [Swiss-Knife (eth.sh)](https://eth.sh/) | Formerly swiss-knife.xyz. Decodes EVM transactions and calldata in a readable way |
 | [rolod0x](https://rolod0x.io/) | Private open-source address book extension: shows your own labels for addresses on any site and chain |
 | [MetaSuites](https://github.com/blocksecteam/metasuites) | BlockSec browser extension (formerly MetaDock) that adds labels, fund-flow and tx tools to explorers |
 
@@ -305,7 +303,6 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [3xpl.com](https://3xpl.com/ton) | Fastest ad-free universal block explorer |
 | [Tonviewer](https://tonviewer.com/) | Explorer by the Tonkeeper team, readable traces of transactions, jettons, NFTs and DNS |
 | [Tonscan](https://tonscan.org/) | An address lookup service, it helps to find details about a given address |
-| [Ton.sh](https://ton.sh) | An address lookup service, it helps to find details about a given address, it supports an API |
 | [Toncoin](https://explorer.toncoin.org/) | A more technical explorer, it helps to query the TON network using different key fields, workchain, shard and so on |
 | [TonAPI](https://docs.tonconsole.com/tonapi) | A platform and API useful to inspect TON addresses and any related assets, it supports anonymous numbers and NFTs |
 | [GetGems](https://getgems.io/top-collections/) | An NFT marketplace for TON network assets |
@@ -321,7 +318,6 @@ Funds rarely stay on Ethereum mainnet. The same `0x` address can be checked on e
 | [Fragment](https://fragment.com/numbers) | A marketplace/auction used to purchase numbers or usernames usable on Telegram `https://fragment.com/username/[username]` |
 | [Ton place](https://ton.place/) | A platform to monetize content and fanbase, dork `site:ton.place [content]` |
 | [Tonex](https://tonex.app/) | A social network directly integrated with the TON network |
-| [TONwhale](https://tonwhales.com/explorer/top) | A list of the top 1000 accounts |
 | [ATOP](https://github.com/aaarghhh/a_TON_of_privacy) | A tool for investigations on TON NFTs like Telegram anonymous numbers, Telegram usernames, and TON domains |
 | [TON Forbes](https://tonforbes.com) | TON Forbes is an intelligent social rating of The Open Network blockchain wallets |
 
@@ -388,7 +384,7 @@ Stolen funds usually leave the chain through a bridge or a cross-chain swap. Mos
 | [MAYAChain Explorer](https://www.explorer.mayachain.info/) | Explorer for MAYAChain, the THORChain fork with Dash, Kujira, Arbitrum and Zcash pools |
 | [Chainflip Scan](https://scan.chainflip.io/) | Chainflip swaps, deposit channels and broker addresses |
 | [Axelarscan](https://axelarscan.io/) | Axelar GMP calls and token transfers between EVM chains and Cosmos |
-| [Across](https://app.across.to/transactions) | Across bridge deposits and relayer fills |
+| [Across](https://across.to/transfers) | Across bridge deposits and relayer fills |
 | [Mayan Explorer](https://explorer.mayan.finance/) | Mayan swaps between Solana, EVM chains and others (Swift, MCTP, Wormhole routes) |
 
 ### Bridge and swap APIs
@@ -407,7 +403,6 @@ Stolen funds usually leave the chain through a bridge or a cross-chain swap. Mos
 | Info / Tool | Description |
 | --- | --- |
 | Tornado Cash denomination matching | Pools take fixed amounts (0.1 / 1 / 10 / 100 ETH). Compare the set of notes deposited by a suspect with the set withdrawn to fresh addresses in the same time window. A matching note set is strong circumstantial evidence, never proof |
-| [Demixing Tornado cash bot](https://flipsidecrypto.xyz/AMLBot/demixin-eth-for-tornadocash-JCcIiS) | Tool for demixing transactions made using Tornado Cash (updated weekly) |
 | CoinJoin (Wasabi, Whirlpool, JoinMarket) | Recognisable by many equal-value outputs in one transaction. Treat the trail as obscured past it and look for post-mix spends that recombine the outputs |
 | CashFusion (Bitcoin Cash) | The BCH equivalent of CoinJoin: many inputs and outputs from different owners in one transaction |
 
@@ -527,7 +522,6 @@ Once an address is linked to a name or a company, these sources help to continue
 | `ipfs routing findprovs <cid>` | Returns the IDs of all nodes having the file (formerly `ipfs dht findprovs`) |
 | `ipfs routing findpeer <nodeID>` | Returns the list of node addresses (IPv4 and IPv6, TCP and UDP) (formerly `ipfs dht findpeer`) |
 | [IPFS scanner](https://github.com/cryptodashie/ipfs/tree/fda709851b21d9ef82eb246da6f96667f14f3ae8) | IPFS scanning can identify newly hosted content or expose information leaks similar to Amazon S3 buckets | 
-| [IPFS browser](https://ipfsbrowser.com/) | Search, view, access, and download IPFS files right in your web browser from any device |
 
 <sub>[⬆ back to top](#table-of-contents)</sub>
 
@@ -552,7 +546,6 @@ Once an address is linked to a name or a company, these sources help to continue
 ## NOTABLE ACCOUNTS TO FOLLOW
 | Account | Description |
 | --- | --- |
-| [CIA_Officer](https://x.com/officer_cia) | Independent Security Researcher • Not the CIA • OpSec & Privacy Guru • On-Chain & OSINT Sleuth |
 | [Rugpullfinder (Inactive)](https://x.com/rugpullfinder) | The NFT community's premier source of information |
 | [ZachXBT](https://x.com/zachxbt) | On-chain sleuth. Rug pull survivor turned 2D detective |
 | [ZachXBT investigations](https://zachxbt.mirror.xyz/) | Long-form investigations by ZachXBT on Mirror |
